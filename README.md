@@ -24,7 +24,7 @@
 -	**Event-driven оркестрация:** Airflow Datasets для триггера ETL по факту закрытия операционного дня в банке;
 -	**Streaming & CDC:** разработка Kafka-консьюмера и мониторинг лагов Debezium (Oracle - Kafka) в Grafana на JMX-метриках;
 -	**Metadata-driven автоматизация:** разработка фреймворка на PL/pgSQL для генерации DDL слоев STG/ODS из метаданных Oracle/PostgreSQL;
--	**·	Интеграция источников:** подключение БД (Oracle, PostgreSQL), REST API и файловых хранилищ (Yandex Cloud);
+-	**Интеграция источников:** подключение БД (Oracle, PostgreSQL), REST API и файловых хранилищ (Yandex Cloud);
 -	**Data Governance:** PoC OpenMetadata с интеграцией бизнес-глоссария и объектов Greenplum через REST API;
 -	**Data Observability & troubleshooting:** мониторинг пайплайнов и инфраструктуры через Grafana + API Yandex Cloud, оперативная диагностика ETL-задач
 -	**AI & LLM Integration:** OpenAI API (Python), Prompt Engineering, автоматизация генерации и рефакторинга SQL-кода
